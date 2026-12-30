@@ -21,6 +21,7 @@ public sealed class CharactersEmotionsMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         string? plugins = OriginalFiles.Plugins(context);
         var book = EmotionBook.Load(Ini(plugins, "CharactersEmotions_emotions.ini"), Ini(plugins, "CharactersEmotions_animemotions.ini"),
             context.Log);

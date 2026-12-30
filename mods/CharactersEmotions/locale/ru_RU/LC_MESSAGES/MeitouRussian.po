@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Toggle Selected Character Ban Key"
+msgstr "Toggle Selected Character Ban Key (недоступная ссылка)"
+
+msgid "emotions ini not found: the shipped default expressions are used"
+msgstr "Эмоции не найдены: используются отправленные выражения по умолчанию"
+
+msgid "No usable [EmotionNormalN] Shape Key sections were found."
+msgstr "Непригодный [EmotionNormalN] Найдены ключевые разделы."
+
+msgid "animation emotions ini not found: no animation emotions"
+msgstr "Эмоции анимации не найдены: нет эмоций анимации"
+
+msgid "[Master] RequirementShapeKey is missing from CharactersEmotions_animemotions.ini."
+msgstr "[Master] ShapeKey отсутствует в CharactersEmotions_animemotions.ini."
+
+msgid "Status Check Frequency (ms)"
+msgstr "Частота проверки состояния (ms)"
+
+msgid "Master Settings"
+msgstr "Основные настройки"
+
+msgid "Status Check Randomizer (ms)"
+msgstr "Рандомайзер проверки статуса (ms)"
+
+msgid "Character Finding Frequency (ms)"
+msgstr "Частота поиска персонажа (ms)"
+
+msgid "Morph Animation Frequency (ms)"
+msgstr "Частота анимации морфов (ms)"
+
+msgid "Only Selected Character"
+msgstr "Только выбранный персонаж"
+
+msgid "Number of Characters"
+msgstr "Количество персонажей"
+
+msgid "EnableOnlySelectedCharacter must be False to use this value."
+msgstr "Выбранный символ должен быть ложным, чтобы использовать это значение."
+
+msgid "Enable Animation Emotions"
+msgstr "Включить анимационные эмоции"
+
+msgid "Animation Emotions"
+msgstr "Анимационные эмоции"
+
+msgid "Enable Speech Morphing"
+msgstr "Позволяет говорить морфинг"
+
+msgid "Speech Morph Change Frequency (ms)"
+msgstr "Частота изменения речи (ms)"
+
+msgid "Speech Morph Transition Time (ms)"
+msgstr "Время перехода речи (ms)"
+
+msgid "Injury Boundary (1.0=100%)"
+msgstr "Граница травматизма ()1.0=100%)"
+
+msgid "Status Check"
+msgstr "Проверка статуса"
+
+msgid "Blinking Frequency (ms)"
+msgstr "Частота мигания (ms)"
+
+msgid "Blinking"
+msgstr "моргать"
+
+msgid "Blinking Randomizer (ms)"
+msgstr "Блинкинг Рандомайзер (мс)"
+
+msgid "Blinking Time (ms)"
+msgstr "Время мигания (мс)"
+
+msgid "Normal Expression Frequency (ms)"
+msgstr "Нормальная частота экспрессии (ms)"
+
+msgid "Normal Expression"
+msgstr "Нормальное выражение"
+
+msgid "Normal Expression Randomizer (ms)"
+msgstr "Рандомайзер нормального выражения (ms)"
+
+msgid "Normal Expression Keep Time (ms)"
+msgstr "Нормальное выражение Храните время (мс)"
+
+msgid "Normal Expression Morph Time (ms)"
+msgstr "Нормальное выражение Морф-время (мс)"
+
+msgid "Attacked Keep Time (ms)"
+msgstr "Атака: Храните время (ms)"
+
+msgid "Attacked Expression"
+msgstr "Нападение на экспрессию"
+
+msgid "Attacked Fade Time (ms)"
+msgstr "Атака на Fade Time (мс)"
+
+msgid "Toggle Menu Key"
+msgstr "Клавиша открытия и закрытия меню"
+
+msgid "the settings window has not been drawn yet; open Settings from the Esc menu's Options"
+msgstr "Окно настроек еще не нарисовано; откройте Настройки из опций меню Esc"
